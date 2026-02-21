@@ -9,8 +9,7 @@ Sadly, although I followed the video step by step, I couldn't get the same resul
 If you want to see the final result, you can go to the asset page where I uploaded the output video.
 
 # Build & Run
-## Prequisites
-### C++ Compiler
+## Compile and run C++ code
 You need to have a C++ compiler installed on your system. 
 
 For example, you can use g++.
@@ -22,7 +21,7 @@ g++ render.cpp -o render -lm
 # chmod +x render
 ./render
 ```
-### FFmpeg
+## Concatenate pictures into a vedio
 You also need to have FFmpeg installed on your system to convert the output raw file to a video file.
 
 To install FFmpeg:
@@ -40,7 +39,7 @@ Now you can use the following command to convert the raw output to a video:
 ```bash
 ffmpeg -i output-%02d.ppm -r 60 output.mp4
 ```
-### A video player
+## Play the vedio!
 Finally, you need a video player that can play the output video file. Any video player that supports .mp4 format should work. (You know how to play a .mp4 vedio on your computer, right?)
 
 For example, you can use mpv:
